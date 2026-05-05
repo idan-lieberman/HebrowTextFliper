@@ -8,7 +8,11 @@
 
 1. **Copy the folder** to any location on the new machine (e.g. `C:\Users\<you>\Tools\TextFlipper`).
 
-2. **Run the installer** — right-click `Install-TextFlipper.ps1` → **Run with PowerShell**.
+2. **Run the installer** — open a PowerShell window and run:
+   ```powershell
+   PowerShell -ExecutionPolicy Bypass -File "C:\Users\<you>\Tools\TextFlipper\Install-TextFlipper.ps1"
+   ```
+   > Adjust the path if you placed the folder elsewhere.
    - If AutoHotkey v2 is not installed, the script will download and run the AHK installer for you. Follow the on-screen prompts.
    - The script copies `TextFlipper.ahk` to `%APPDATA%\TextFlipper\` and creates a startup shortcut so it launches automatically on login.
    - TextFlipper starts immediately — no reboot needed.
